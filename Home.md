@@ -74,11 +74,12 @@ The "Standard" dice roller can also accept arguments in either `{` `}` or `(` `)
 | s > `n`                | Success if greater than `n` is rolled.|
 | s > `n`                | Success if `n` or greater is rolled.  |
 
-### Failure
+### Keep/Drop Highest/Lowest
 |       Arguments         |               Description                  |
 |-------------------------|--------------------------------------------|
-| f`n`, f=`n`            | Failure if `n` is rolled.          |
-| f < `n`                | Failure if less than `n` is rolled.|
-| f <= `n`               | Failure if `n` or less is rolled.  |
-| f > `n`                | Failure if greater than `n` is rolled.|
-| f > `n`                | Failure if `n` or greater is rolled.  |
+| kh`n`, kh=`n`           | Keep highest `n` rolls, the others are dropped |
+| kl`n`, kl=`n`           | Keep lowest `n` rolls, the others are dropped |
+| dh`n`, dh=`n`           | Drop highest `n` rolls |
+| dl`n`, dl=`n`           | Drop lowest `n` rolls |
+
+
